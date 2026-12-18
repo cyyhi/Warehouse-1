@@ -1,6 +1,6 @@
 # a-index
 
-本仓库存放 `a-index.hrml.html`，一个从 WorkBuddy 资料库导出的网页文件。
+本仓库存放 `a-index.hrml.html`，一个从 WorkBuddy 资料库导出的网页文件。建议用Google Chrome打开，其他浏览器打开很容易出现问题。
 
 ## 文件说明
 
